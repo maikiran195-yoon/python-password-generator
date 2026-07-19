@@ -2,7 +2,7 @@ import requests
 
 print("\n🌦️------ WEATHER APP ------")
 
-api_key = "c49b244e757cd69a341429dcd8b4b182"
+api_key = "YOUR_API_KEY"
 
 city = input("📍Enter city name: ")
 url = f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}&units=metric"
